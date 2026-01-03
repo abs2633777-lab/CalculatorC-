@@ -1,0 +1,15 @@
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\bin\Debug\net10.0-windows\CalculatorForm.exe
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\bin\Debug\net10.0-windows\CalculatorForm.deps.json
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\bin\Debug\net10.0-windows\CalculatorForm.runtimeconfig.json
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\bin\Debug\net10.0-windows\CalculatorForm.dll
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\bin\Debug\net10.0-windows\CalculatorForm.pdb
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\CalculatorForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\CalculatorForm.AssemblyInfoInputs.cache
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\CalculatorForm.AssemblyInfo.cs
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\CalculatorForm.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\CalculatorForm.sourcelink.json
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\CalculatorForm.dll
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\refint\CalculatorForm.dll
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\CalculatorForm.pdb
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\CalculatorForm.genruntimeconfig.cache
+C:\Users\Dell\Documents\CSharp\Expremient1\CalculatorForm\obj\Debug\net10.0-windows\ref\CalculatorForm.dll
